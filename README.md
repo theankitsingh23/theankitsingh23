@@ -1,4 +1,4 @@
-# Hi, I'm Ankit Singh
+# Hi, I'm Ankit Gaurav
 
 B.Tech Computer Science student building practical software across backend, web, and systems. Focused on writing clean code and shipping working projects.
 
